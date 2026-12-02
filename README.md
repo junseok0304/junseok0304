@@ -14,7 +14,7 @@
 # Skills
 
 ### Language
-Java / Spring / Python / JS 
+Java(Spring) / Python / JS 
 <br>
 
 ### Frontend
@@ -43,6 +43,8 @@ GDGoC 연합 아이디어톤 우수상 (2024.11.01), GDGoC DevWave Global 아이
 
 
 ### < 자격 >
+
+ADsP 데이터 분석 준전문가 - 2026.11.20
 
 YBM COS PRO 2급 파이썬 - 2022.07
 
