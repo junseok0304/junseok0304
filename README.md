@@ -9,7 +9,7 @@
 
 개발을 통한 더 나은 세상 만들기 (Make IT Better.)
 
-소프트웨어 엔지니어지만 나도 사용자가 되고 싶은 서비스를 만드는 사람입니다.
+사용하고 싶어지는 서비스를 만드는 사람입니다.
 
 # Skills
 
@@ -26,25 +26,24 @@ Figma / Git / Notion / Slack / Jira
 
 ### < 약력 >
 
-현) DND 15기 Backend Developer (2026.07 ~ )
+현) S.owl 교내 개발자동아리 소속 부원 
 
-현) S.owl 교내 개발자동아리 소속 부원
-
-전) GDG on Campus SKHU 3기 SERVER MEMBER (2024.09 ~ )
+전) GDG on Campus SKHU 3기 SERVER MEMBER (2024.09 ~ 2025.06)
 
 전) 구름톤 유니브 9oormthonuniv 4기 SERVER 미르미 (2025.03 ~ 2025.12)
 
 전) GDG on Campus SKHU 25-26 4기 Organizer 대표 (2025.06 ~ 2026.07)
 
-GDGoC 연합 아이디어톤 우수상 (2024.11.01), GDGoC DevWave Global 아이디어톤 대상 (2025.02.23)
+전) DND 15기 Backend Developer (2026.07 ~ 2026.09)
 
+GDGoC 연합 아이디어톤 우수상 (2024.11.01), GDGoC DevWave Global 아이디어톤 대상 (2025.02.23)
 
 <br>
 
 
 ### < 자격 >
 
-ADsP 데이터 분석 준전문가 - 2026.11.20
+ADsP 데이터 분석 준전문가 - 2026.11
 
 YBM COS PRO 2급 파이썬 - 2022.07
 
